@@ -716,7 +716,7 @@ ol.steps li + li { margin-top: 0.55rem; }
 .print-actions .btn-solid { background: var(--green); color: #fff; border: 2px solid var(--green); cursor: pointer; font: inherit; font-weight: 600; }
 
 @media print {
-  .print-actions, .screen-only, .related, .sources, .cta-soft, .nav-more { display: none !important; }
+  .print-actions, .screen-only, .related, .sources, .cta-soft, .nav-more, .callback-inline { display: none !important; }
   .checklist li, .write-lines li { break-inside: avoid; }
   .tour-meta { border-color: #999; }
   h2 { break-after: avoid; }
@@ -724,3 +724,10 @@ ol.steps li + li { margin-top: 0.55rem; }
 ul.checklist { list-style: none; padding-left: 0; }
 .write-lines li { flex-wrap: nowrap; }
 .write-lines li > span:first-child { white-space: nowrap; }
+
+/* Inline "Request a callback" links to the home page form */
+.callback-inline { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin: 0 0 1.6rem; }
+.callback-inline span { color: var(--muted); font-size: 0.95rem; flex: 1 1 16rem; }
+.btn-callback { background: var(--green); color: #fff; border-color: var(--green); }
+.btn-callback:hover { background: var(--green-dark); color: #fff; border-color: var(--green-dark); }
+.callback-end { margin-top: 0.4rem; }
