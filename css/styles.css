@@ -706,3 +706,18 @@ ol.steps li + li { margin-top: 0.55rem; }
   }
   .nav-more ul a { font-size: 0.82rem; }
 }
+
+/* Printable tour checklist */
+.write-lines { list-style: none; padding: 0; margin: 0.6rem 0 1.4rem; }
+.write-lines li { display: flex; align-items: flex-end; gap: 0.5rem; margin-bottom: 0.9rem; }
+.write-lines .line { flex: 1; border-bottom: 1px solid #6b7a72; min-height: 1.3rem; }
+.tour-meta { background: #fff; border: 1px solid var(--line); padding: 1rem 1.2rem 0.2rem; margin: 0 0 1.6rem; }
+.print-actions { margin: 0 0 1.4rem; }
+.print-actions .btn-solid { background: var(--green); color: #fff; border: 2px solid var(--green); cursor: pointer; font: inherit; font-weight: 600; }
+
+@media print {
+  .print-actions, .screen-only, .related, .sources, .cta-soft, .nav-more { display: none !important; }
+  .checklist li, .write-lines li { break-inside: avoid; }
+  .tour-meta { border-color: #999; }
+  h2 { break-after: avoid; }
+}
