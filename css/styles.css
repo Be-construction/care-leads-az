@@ -721,3 +721,6 @@ ol.steps li + li { margin-top: 0.55rem; }
   .tour-meta { border-color: #999; }
   h2 { break-after: avoid; }
 }
+ul.checklist { list-style: none; padding-left: 0; }
+.write-lines li { flex-wrap: nowrap; }
+.write-lines li > span:first-child { white-space: nowrap; }
