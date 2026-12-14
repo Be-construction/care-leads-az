@@ -18,4 +18,4 @@ The site uses `.nojekyll`, so a `_config.yml` exclude would not apply.
   - https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/survivors-pension/rates/
   - https://www.va.gov/pension/aid-attendance-housebound/
 - Only use figures that VA.gov itself shows. Do not use COLA estimates from non-VA sites.
-- Status Dec 10, 2026: VA.gov still shows the December 1, 2025 tables (Veterans rates page last updated December 18, 2025; Survivors rates page last updated August 17, 2026; A&A page last updated May 8, 2026). No 12/1/2026 tables yet.
+- Status Dec 14, 2026 (re-checked; unchanged since Dec 10): VA.gov still shows the December 1, 2025 tables (Veterans rates page last updated December 18, 2025; Survivors rates page last updated August 17, 2026; A&A page last updated May 8, 2026). No 12/1/2026 tables yet.
