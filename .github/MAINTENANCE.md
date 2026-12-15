@@ -7,15 +7,17 @@ The site uses `.nojekyll`, so a `_config.yml` exclude would not apply.
 ## VA pension and Aid & Attendance figures
 
 - Pages with VA figures: `veterans-benefits-assisted-living-arizona/` and `paying-for-assisted-living-arizona/`.
-- As of Dec 10, 2026, both pages use VA.gov's rate tables dated "cost-of-living increase: December 1, 2025":
-  - Veteran, no dependents, Aid and Attendance MAPR: $29,093
-  - Veteran, 1 dependent, Aid and Attendance MAPR: $34,488
-  - Surviving spouse, no dependents, Aid and Attendance MAPR: $18,697
-  - Net worth limit: $163,699 (VA.gov lists it for December 1, 2025, to November 30, 2026)
-- **To do:** once VA.gov posts its rate tables for the cost-of-living increase of December 1, 2026, update the figures on both pages together so they stay consistent, and update the date wording next to them.
+- As of Dec 15, 2026, VA.gov's Veterans Pension rates page shows the table for the cost-of-living increase of December 1, 2026 (increase factor 3.6%), and both pages now use it for Veterans:
+  - Veteran, no dependents, Aid and Attendance MAPR: $30,141 (Housebound $22,081; neither $18,069)
+  - Veteran, 1 dependent, Aid and Attendance MAPR: $35,730 (Housebound $27,672; neither $23,662)
+  - Veterans Pension net worth limit: $169,593 (VA.gov lists it for December 1, 2026, to November 30, 2027)
+- VA.gov's Survivors Pension rates page still showed the December 1, 2025 table on Dec 15, 2026 (increase factor 2.8%), so the surviving spouse figures stay on that table and are labeled with their date:
+  - Surviving spouse, no dependents, Aid and Attendance MAPR: $18,697 (Housebound $14,298; neither $11,699)
+  - Survivors Pension net worth limit: $163,699 (VA.gov lists it for December 1, 2025, to November 30, 2026)
+- **To do:** once the Survivors Pension rates page posts its December 1, 2026 table, update the surviving spouse rows, the survivors net worth wording, and the FAQ text on both pages together (FAQ schema text must match the visible text).
 - **Each round:** check these VA.gov pages for new tables before reporting:
   - https://www.va.gov/pension/veterans-pension-rates/
   - https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/survivors-pension/rates/
   - https://www.va.gov/pension/aid-attendance-housebound/
 - Only use figures that VA.gov itself shows. Do not use COLA estimates from non-VA sites.
-- Status Dec 15, 2026 (re-checked again for round 37; unchanged since Dec 10): VA.gov still shows the December 1, 2025 tables (Veterans rates page last updated December 18, 2025; Survivors rates page last updated August 17, 2026; A&A page last updated May 8, 2026). No 12/1/2026 tables yet.
+- Status Dec 15, 2026 (round 38): VA.gov Veterans rates page (last updated December 15, 2026) now shows the December 1, 2026 table; both site pages were updated for the Veteran figures and net worth limit. The Survivors rates page (last updated August 17, 2026) still shows December 1, 2025; the A&A page was last updated May 8, 2026. Surviving spouse figures unchanged and dated on the pages.
