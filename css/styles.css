@@ -797,3 +797,7 @@ ul.checklist { list-style: none; padding-left: 0; }
 .table-scroll { max-width: 100%; }
 .table-scroll table { table-layout: fixed; width: 100%; }
 .table-scroll th, .table-scroll td { overflow-wrap: break-word; padding: 0.45rem 0.4rem; }
+
+/* Round 124: homepage starting points */
+.start-here ul { margin-top: 0.4rem; }
+.start-here li { margin-bottom: 0.35rem; }
