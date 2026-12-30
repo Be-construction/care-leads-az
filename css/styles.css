@@ -731,3 +731,20 @@ ul.checklist { list-style: none; padding-left: 0; }
 .btn-callback { background: var(--green); color: #fff; border-color: var(--green); }
 .btn-callback:hover { background: var(--green-dark); color: #fff; border-color: var(--green-dark); }
 .callback-end { margin-top: 0.4rem; }
+
+/* Keep shortened desktop navigation readable on narrower desktop screens */
+@media (min-width: 1024px) {
+  .header-actions nav,
+  .nav-toggle:checked ~ nav {
+    flex-wrap: wrap;
+  }
+  .header-actions nav a {
+    white-space: nowrap;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .header-actions nav a {
+    padding-inline: 0.3rem;
+    font-size: 0.76rem;
+  }
+}
