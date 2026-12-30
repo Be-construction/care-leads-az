@@ -748,3 +748,14 @@ ul.checklist { list-style: none; padding-left: 0; }
     font-size: 0.76rem;
   }
 }
+
+/* Round 122: language links and on-this-page jump lists */
+.lang-link { font-size: 0.95rem; margin: 0.75rem 0 0; }
+.page-head .lang-link a { color: #fff; text-decoration: underline; }
+.on-this-page { margin: 0 0 1.5rem; padding: 0.9rem 1.1rem; background: var(--green-soft); border-left: 4px solid var(--green); }
+.on-this-page .on-this-page-label { font-weight: 700; margin: 0 0 0.4rem; color: var(--green); }
+.on-this-page ul { margin: 0; padding-left: 1.2rem; }
+.on-this-page li { margin: 0.2rem 0; }
+@media (min-width: 800px) {
+  .content > .on-this-page { max-width: var(--max); }
+}
