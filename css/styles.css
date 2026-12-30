@@ -759,3 +759,41 @@ ul.checklist { list-style: none; padding-left: 0; }
 @media (min-width: 800px) {
   .content > .on-this-page { max-width: var(--max); }
 }
+
+/* Round 123: all-guides search filter */
+.guide-filter { margin: 0 0 1.5rem; }
+.guide-filter label { display: block; font-weight: 700; color: var(--green); margin: 0 0 0.4rem; }
+.guide-filter input[type="search"] {
+  display: block;
+  width: 100%;
+  max-width: 32rem;
+  box-sizing: border-box;
+  font: inherit;
+  font-size: 1rem;
+  padding: 0.65rem 0.8rem;
+  border: 2px solid var(--green);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+}
+.guide-search-status { margin: 0.5rem 0 0; font-weight: 600; }
+.guide-search-status:empty { margin: 0; }
+.guide-search-empty { margin: 0.5rem 0 0; padding: 0.8rem 1rem; background: var(--green-soft); border-left: 4px solid var(--green); }
+.guide-filter [hidden], .content li[hidden], .content h2[hidden], .content ul[hidden] { display: none !important; }
+@media (min-width: 800px) {
+  .content > .guide-filter { max-width: var(--max); }
+}
+.nsg-after-photos { margin: 1.4rem 0 0.4rem; }
+.btn-call-inline { background: transparent; color: var(--green); border-color: var(--green); }
+.btn-call-inline:hover { background: var(--green); color: #fff; }
+.nearby-areas ul { columns: 2; column-gap: 2rem; }
+.nearby-areas li { break-inside: avoid; margin-bottom: 0.35rem; }
+@media (max-width: 640px) {
+  .nearby-areas ul { columns: 1; }
+}
+@media (min-width: 800px) {
+  .content > .nearby-areas { max-width: var(--max); }
+}
+.table-scroll { max-width: 100%; }
+.table-scroll table { table-layout: fixed; width: 100%; }
+.table-scroll th, .table-scroll td { overflow-wrap: break-word; padding: 0.45rem 0.4rem; }
