@@ -837,3 +837,19 @@ ul.checklist { list-style: none; padding-left: 0; }
   .compare-table th { background: #fff; }
   .compare-table td::before { content: none; }
 }
+
+/* Round 129: printable family move planner */
+@media screen and (min-width: 641px), print {
+  .move-planner .compare-table thead th:first-child,
+  .move-planner .compare-table tbody th { width: 56%; }
+}
+.move-planner h3 { margin: 1.4rem 0 0.5rem; }
+@media print {
+  .compare-homes.move-planner { margin: 0; }
+  .move-planner > h2, .move-planner > p { margin-bottom: 0.4rem; }
+  .move-planner h3 { margin: 0.7rem 0 0.25rem; break-after: avoid; page-break-after: avoid; }
+  .move-planner .compare-table { margin: 0; break-inside: avoid; page-break-inside: avoid; }
+  .move-planner .compare-table td { height: 0.36in; }
+  .move-planner .compare-table th, .move-planner .compare-table td { padding: 3px 6px; }
+  body:has(.move-planner) .main { padding-bottom: 0; }
+}
