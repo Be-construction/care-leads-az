@@ -859,3 +859,16 @@ ul.checklist { list-style: none; padding-left: 0; }
   html[lang="es"] body:has(#compare-respite) .main { padding-bottom: 0; }
   html[lang="es"] body:has(#compare-respite) #next-steps { margin-bottom: 0; }
 }
+
+/* Round 134: Spanish care comparison table */
+.care-types-table { table-layout: fixed; width: 100%; }
+.care-types-table th, .care-types-table td { overflow-wrap: break-word; }
+.care-types-table th:first-child, .care-types-table td:first-child { width: 30%; }
+@media screen and (max-width: 699px) {
+  .care-types-table, .care-types-table tbody, .care-types-table tr, .care-types-table td { display: block; width: 100%; box-sizing: border-box; }
+  .care-types-table thead { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  .care-types-table caption { display: block; }
+  .care-types-table tr { margin: 0 0 1rem; border: 1px solid var(--line); }
+  .care-types-table td { width: 100%; border: 0; }
+  .care-types-table td:first-child { width: 100%; background: var(--green-soft); }
+}
