@@ -853,3 +853,9 @@ ul.checklist { list-style: none; padding-left: 0; }
   .move-planner .compare-table th, .move-planner .compare-table td { padding: 3px 6px; }
   body:has(.move-planner) .main { padding-bottom: 0; }
 }
+
+/* Round 132: Spanish respite page print ending */
+@media print {
+  html[lang="es"] body:has(#compare-respite) .main { padding-bottom: 0; }
+  html[lang="es"] body:has(#compare-respite) #next-steps { margin-bottom: 0; }
+}
